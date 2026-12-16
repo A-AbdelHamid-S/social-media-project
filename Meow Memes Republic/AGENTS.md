@@ -1,0 +1,3 @@
+# Meow Memes Republic guidance
+
+For project images, read the relevant workflow before generating: [.agents/skills/meow-reel-scenes/SKILL.md](.agents/skills/meow-reel-scenes/SKILL.md) for 9:16 room/street reel backgrounds, or [.agents/skills/meow-transparent-items/SKILL.md](.agents/skills/meow-transparent-items/SKILL.md) for isolated transparent props. Use the available image generation tool for image requests. The current user's instructions and supplied references take precedence over defaults. Read [safe-area.md](safe-area.md) for Facebook framing and its limitations.

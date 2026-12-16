@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Video Contact Sheet</title>
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      color: #fff;
+      font: 16px Arial, sans-serif;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding: 12px;
+    }
+    .frame {
+      background: #222;
+    }
+    canvas {
+      width: 100%;
+      display: block;
+    }
+    .label {
+      padding: 8px;
+      color: #ddd;
+    }
+  </style>
+</head>
+<body>
+  <video id="video" src="../newbeforeandafterai.mp4" crossorigin="anonymous" muted playsinline></video>
+  <div id="grid" class="grid"></div>
+  <script>
+    const video = document.getElementById('video');
+    const grid = document.getElementById('grid');
+    const times = [0.2, 1.5, 3.0, 4.8, 6.2, 8.0, 10.5, 13.2];
+
+    function seek(time) {
+      return new Promise((resolve) => {
+        const done = () => {
+          video.removeEventListener('seeked', done);
+          resolve();
+        };
+        video.addEventListener('seeked', done);
+        video.currentTime = time;
+      });
+    }
+
+    async function draw() {
+      await new Promise((resolve) => video.addEventListener('loadedmetadata', resolve, { once: true }));
+      for (const time of times) {
+        await seek(Math.min(time, video.duration - 0.1));
+        const wrap = document.createElement('div');
+        wrap.className = 'frame';
+        const canvas = document.createElement('canvas');
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+        canvas.getContext('2d').drawImage(video, 0, 0, canvas.width, canvas.height);
+        const label = document.createElement('div');
+        label.className = 'label';
+        label.textContent = `${time.toFixed(1)}s`;
+        wrap.append(canvas, label);
+        grid.append(wrap);
+      }
+      document.body.dataset.ready = 'true';
+    }
+
+    draw();
+  </script>
+</body>
+</html>

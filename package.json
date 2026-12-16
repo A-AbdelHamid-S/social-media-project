@@ -1,0 +1,13 @@
+{
+  "name": "fb-vibe-coding-meme-research",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "meta:analytics": "node scripts/meta-page-analytics.mjs",
+    "meta:debug": "node scripts/meta-debug-token.mjs",
+    "meta:debug-video": "node scripts/meta-debug-video.mjs",
+    "meta:pull": "node scripts/meta-pull.mjs",
+    "research": "node scripts/serpapi-research.mjs"
+  }
+}

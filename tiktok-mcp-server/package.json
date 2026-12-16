@@ -1,0 +1,21 @@
+{
+  "name": "tiktok-analytics-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs",
+    "oauth:login": "node oauth-login.mjs",
+    "test": "node smoke-test.mjs",
+    "test:live": "node live-test.mjs",
+    "test:config": "node server.mjs --check-config"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^3.25.76"
+  }
+}

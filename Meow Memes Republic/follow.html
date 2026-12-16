@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Follow Animation</title>
+  <style>
+    *{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#000}body{display:grid;place-items:center}
+    .stage{position:relative;width:min(100vw,56.25vh);height:min(100vh,177.7778vw);aspect-ratio:9/16;overflow:hidden;background:#000}
+    .card{position:absolute;top:56%;left:50%;display:flex;align-items:center;width:76%;height:9.2%;min-height:64px;padding:1.7% 3.2%;gap:4%;border-radius:999px;background:#fff;box-shadow:0 4px 9px #0002;transform:translate(-50%,-50%);animation:cardIn 5s cubic-bezier(.22,1,.36,1) infinite}
+    .logo{display:block;flex:0 0 auto;height:78%;width:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;background:#000}
+    button{flex:1;height:64%;margin:0;padding:0 4%;border:0;border-radius:8px;background:#f2285b;color:#fff;font:700 clamp(15px,3.1vw,30px)/1 Arial,sans-serif;transition:transform .15s,background .28s,color .28s,width .28s;cursor:pointer}
+    button:active,button.pressing{transform:scale(.94)}button.following{color:#333;background:#e4e4e4}
+    .cursor{position:absolute;z-index:3;top:57%;left:82%;width:5%;opacity:0;transform:rotate(-8deg);filter:drop-shadow(1px 2px 1px #0004);pointer-events:none;animation:cursorClick 5s ease-in-out infinite}
+    .cursor path{fill:#fff;stroke:#898989;stroke-width:2.1;stroke-linejoin:round}
+    .watermark{position:absolute;left:50%;top:25%;width:34%;aspect-ratio:1;object-fit:contain;opacity:.92;transform:translateX(-50%);filter:drop-shadow(0 4px 10px #0003)}
+    .handle{position:absolute;top:45.5%;left:50%;width:100%;transform:translateX(-50%);color:#fff;text-align:center;font:700 25px/1.1 Arial,Helvetica,sans-serif;letter-spacing:.01em;white-space:nowrap;text-shadow:0 2px 8px #000}
+    @keyframes cardIn{0%,7%{opacity:0;transform:translate(-50%,-50%) scale(.65)}14%{opacity:1;transform:translate(-50%,-50%) scale(1.04)}19%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-50%) scale(.8)}}
+    @keyframes cursorClick{0%,28%{opacity:0;top:64%;left:84%}38%{opacity:1}48%{opacity:1;top:55.3%;left:64%;transform:rotate(-8deg) scale(1)}51%{opacity:1;top:55.3%;left:64%;transform:rotate(-8deg) scale(.82)}55%,72%{opacity:1;top:55.3%;left:64%;transform:rotate(-8deg) scale(1)}82%,100%{opacity:0;top:62%;left:84%}}
+    @media(prefers-reduced-motion:reduce){.card,.cursor{animation:none}.cursor{display:none}}
+  </style>
+</head>
+<body>
+  <main class="stage">
+    <section class="card" aria-label="Follow account">
+      <img class="logo" src="file:///C:/Users/MOON_LAP/Downloads/Tiktok_icon.svg.webp" alt="TikTok">
+      <button type="button" aria-pressed="false" onclick="toggleFollow(this)">Follow</button>
+    </section>
+    <svg class="cursor" viewBox="0 0 32 44" aria-hidden="true"><path d="M3 2v33l8-8 6 14 6-3-6-13h11z"/></svg>
+    <img class="watermark" src="file:///G:/MemePageWork/catmeme/catwatermark.png" alt="Meow Memes Republic">
+    <div class="handle">@meowmemesrepublic</div>
+  </main>
+  <script>
+    function toggleFollow(button){
+      const isFollowing=button.classList.toggle('following');
+      button.textContent=isFollowing?'Following':'Follow';
+      button.setAttribute('aria-pressed',String(isFollowing));
+    }
+    const followButton=document.querySelector('button');
+    function setFollowState(isFollowing){
+      followButton.classList.toggle('following',isFollowing);
+      followButton.textContent=isFollowing?'Following':'Follow';
+      followButton.setAttribute('aria-pressed',String(isFollowing));
+    }
+    function playFollowAnimation(){
+      setFollowState(false);
+      setTimeout(()=>setFollowState(true),2550);
+      setTimeout(playFollowAnimation,5000);
+    }
+    playFollowAnimation();
+  </script>
+</body>
+</html>

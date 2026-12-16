@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-label="Claude status label contact sheet">
+  <rect width="720" height="720" fill="#ffffff"/>
+  <g transform="translate(100 72)">
+    <rect x="0" y="0" width="420" height="132" rx="16" fill="#ffffff" stroke="#d9d9d4" stroke-width="4"/>
+    <g transform="translate(62 66)" fill="none" stroke="#c9645b" stroke-width="8" stroke-linecap="round">
+      <path d="M0 -23 L0 -9"/><path d="M0 9 L0 23"/><path d="M-23 0 L-9 0"/><path d="M9 0 L23 0"/><path d="M-16.3 -16.3 L-6.4 -6.4"/><path d="M6.4 6.4 L16.3 16.3"/><path d="M16.3 -16.3 L6.4 -6.4"/><path d="M-6.4 6.4 L-16.3 16.3"/>
+    </g>
+    <text x="104" y="78" fill="#2f2f2f" font-family="Inter, Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Thinking...</text>
+  </g>
+  <g transform="translate(100 220)">
+    <rect x="0" y="0" width="520" height="132" rx="16" fill="#ffffff" stroke="#d9d9d4" stroke-width="4"/>
+    <g transform="translate(62 66)" fill="none" stroke="#c9645b" stroke-width="8" stroke-linecap="round">
+      <path d="M0 -23 L0 -9"/><path d="M0 9 L0 23"/><path d="M-23 0 L-9 0"/><path d="M9 0 L23 0"/><path d="M-16.3 -16.3 L-6.4 -6.4"/><path d="M6.4 6.4 L16.3 16.3"/><path d="M16.3 -16.3 L6.4 -6.4"/><path d="M-6.4 6.4 L-16.3 16.3"/>
+    </g>
+    <text x="104" y="78" fill="#2f2f2f" font-family="Inter, Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Transmuting...</text>
+  </g>
+  <g transform="translate(100 368)">
+    <rect x="0" y="0" width="420" height="132" rx="16" fill="#ffffff" stroke="#d9d9d4" stroke-width="4"/>
+    <g transform="translate(62 66)" fill="none" stroke="#c9645b" stroke-width="8" stroke-linecap="round">
+      <path d="M0 -23 L0 -9"/><path d="M0 9 L0 23"/><path d="M-23 0 L-9 0"/><path d="M9 0 L23 0"/><path d="M-16.3 -16.3 L-6.4 -6.4"/><path d="M6.4 6.4 L16.3 16.3"/><path d="M16.3 -16.3 L6.4 -6.4"/><path d="M-6.4 6.4 L-16.3 16.3"/>
+    </g>
+    <text x="104" y="78" fill="#2f2f2f" font-family="Inter, Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Perusing...</text>
+  </g>
+  <g transform="translate(100 516)">
+    <rect x="0" y="0" width="470" height="132" rx="16" fill="#ffffff" stroke="#d9d9d4" stroke-width="4"/>
+    <g transform="translate(62 66)" fill="none" stroke="#c9645b" stroke-width="8" stroke-linecap="round">
+      <path d="M0 -23 L0 -9"/><path d="M0 9 L0 23"/><path d="M-23 0 L-9 0"/><path d="M9 0 L23 0"/><path d="M-16.3 -16.3 L-6.4 -6.4"/><path d="M6.4 6.4 L16.3 16.3"/><path d="M16.3 -16.3 L6.4 -6.4"/><path d="M-6.4 6.4 L-16.3 16.3"/>
+    </g>
+    <text x="104" y="78" fill="#2f2f2f" font-family="Inter, Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Incubating...</text>
+  </g>
+</svg>
