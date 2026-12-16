@@ -10,7 +10,6 @@
         "cwd": "${workspaceFolder}/facebook-mcp-site"
       },
       "runOptions": {
-        "runOn": "folderOpen",
         "instanceLimit": 1
       },
       "presentation": {
