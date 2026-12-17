@@ -10,3 +10,6 @@ Use these project workflows when asking for image generation in this workspace:
 Project skills use the standard `.agents/skills/<name>/SKILL.md` layout. Start a new Codex session with this folder as the working project for automatic discovery; availability can depend on the host and session. From the parent workspace or an existing session, ask the agent to read the linked skill file explicitly. These files guide an agent with workspace access; they do not automatically install a skill into unrelated ChatGPT web chats.
 
 The nine distinct shared-chat links provided by the user could not be accessed by the web tool during setup. Therefore the skills reflect the user's current instructions and attached examples, not those conversation transcripts. Add verified details from the chats or data export when available. The supplied red safe-area image has no readable measurements; see the safe-area guide before treating it as a template.
+## Follow screens
+
+Use the [follow-screen guidance](follow-screen.md) and [browser studio](assets/follow-web/) for the current workflow. Earlier rendered videos are in [follow-screens](assets/follow-screens/); the older follow.html is not the current studio.
