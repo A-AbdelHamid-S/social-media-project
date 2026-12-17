@@ -52,3 +52,25 @@ The authoritative instructions for creating reel images are in the [meow-reel-sc
 - File: [sunlit-park-bench-welcome-banner.png](sunlit-park-bench-welcome-banner.png)
 - Revision of: `sunlit-park-bench.png`. Added a physical banner bearing «اهلا بكم في حديقة المياو للحيوانات» above the bench, retaining the park setting and viewpoint.
 - Review: No target-app preview or user feedback recorded.
+
+## Egyptian BRT bus interior at night
+
+- File: [egypt-brt-bus-interior-night.png](egypt-brt-bus-interior-night.png)
+- References: The first supplied image guided the Egyptian BRT corridor; the second guided the interior viewpoint and seat framing.
+- Composition: Empty bus interior at night overlooking traffic and BRT buses; no cat or social media overlays were requested. The foreground seat extends below the conservative key-content area; check the target-app preview.
+- Review: No user feedback or target-app preview recorded.
+
+
+## Egyptian BRT bus queue at night
+
+- File: [egypt-brt-bus-queue-night.png](egypt-brt-bus-queue-night.png)
+- Revision of: egypt-brt-bus-interior-night.png. User requested a viewpoint from a bus at the back of the BRT queue and consistent traffic direction. The visible buses and cars show their rear ends and taillights, although the lane is visible through the side window, so the exact vehicle geometry remains approximate.
+- Review: No user feedback or target-app preview recorded; the foreground seat extends below the conservative key-content area.
+
+
+## Egyptian bedroom overlooking Cairo at night
+
+- File: [egyptian-bedroom-cairo-night-posters.png](egyptian-bedroom-cairo-night-posters.png)
+- References: The first image supplied bedroom furnishings; the second supplied the view across the bed toward the window; the third supplied the Nile riverfront and bridge; the fourth and fifth supplied wall poster designs.
+- Composition: Ornate bedroom furniture and colorful bedding, wall posters, and a nighttime Cairo riverfront through the window. No dog or social media overlays requested.
+- Review: Poster text and skyline are generated approximations; the posters extend beyond the conservative side and top safe-area boundaries. Target-app preview and user feedback have not been recorded.
