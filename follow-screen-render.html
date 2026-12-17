@@ -1,20 +1,20 @@
-﻿<!doctype html><canvas id="c" width="1080" height="1920"></canvas><script>
+<!doctype html><canvas id="c" width="1080" height="1920"></canvas><script>
 const x=c.getContext('2d'), layer=document.createElement('canvas');layer.width=840;layer.height=400;const lx=layer.getContext('2d',{willReadFrequently:true});
 function draw(img,handle,p,v){
 x.fillStyle='#070a10';x.fillRect(0,0,1080,1920);let g=x.createRadialGradient(540,720,30,540,720,650);g.addColorStop(0,'#15243b');g.addColorStop(1,'#070a10');x.fillStyle=g;x.fillRect(0,0,1080,1920);
-x.drawImage(img,375,400,330,330);x.fillStyle='#f7f9fc';x.textAlign='center';x.textBaseline='middle';x.font='700 49px Arial';x.fillText(handle,540,805);
+x.drawImage(img,375,400,330,330);x.fillStyle='#f7f9fc';x.textAlign='center';x.textBaseline='middle';x.font='700 68px Arial';x.fillText(handle,540,883);
 lx.clearRect(0,0,840,400);
 let crop=p==='tiktok'?[100,720,840,400]:[120,760,840,400];
 lx.drawImage(v,...crop,0,0,840,400);
 let frame=lx.getImageData(0,0,840,400),d=frame.data;
 for(let i=0;i<d.length;i+=4){let r=d[i],g=d[i+1],b=d[i+2];if(p!=='youtube'){let green=g-Math.max(r,b);if(green>45&&g>80){d[i+3]=0}else if(green>15&&g>80){d[i+3]=Math.round(255*(45-green)/30);d[i+1]=Math.min(g,Math.max(r,b)+20)}}else{let px=(i/4)%840,py=Math.floor(i/4/840);let cy=197, radius=72, inside=py>=125&&py<=269&&px>=45&&px<=795&&(px>=117&&px<=723||((px<117?(px-117)*(px-117):(px-723)*(px-723))+(py-cy)*(py-cy)<=radius*radius));if(!inside&&Math.max(r,g,b)<75)d[i+3]=0;}}
-lx.putImageData(frame,0,0);x.drawImage(layer,p==='facebook'?95:p==='tiktok'?155:120,800);
+lx.putImageData(frame,0,0);x.save();x.translate(540+(p==='facebook'?-25:p==='tiktok'?35:0)*.8,1080);x.scale(.8,.8);x.drawImage(layer,-420,-200);x.restore();
 }
 async function render(logoURL,handle,p,videoURL){
 const img=new Image();img.src=logoURL;await img.decode();const v=document.createElement('video');v.src=videoURL;v.preload='auto';v.playsInline=true;await new Promise((r,j)=>{v.onloadeddata=r;v.onerror=()=>j(Error('Cannot load reference video'))});
-const start=p==='tiktok'?3.8:0,duration=p==='tiktok'?3.25:p==='facebook'?5.85:6.4;v.currentTime=start;await new Promise(r=>v.onseeked=r);
+const start=p==='tiktok'?3.8:0,duration=p==='tiktok'?3.25:p==='facebook'?5.85:6.4;v.playbackRate=duration/3;v.currentTime=start;await new Promise(r=>v.onseeked=r);
 const ac=new AudioContext(),dest=ac.createMediaStreamDestination();ac.createMediaElementSource(v).connect(dest);await ac.resume();
 const stream=c.captureStream(30);dest.stream.getAudioTracks().forEach(t=>stream.addTrack(t));const mime=MediaRecorder.isTypeSupported('video/mp4')?'video/mp4':'video/webm;codecs=vp9,opus',rec=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:15000000,audioBitsPerSecond:192000}),chunks=[];
-rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};let result=new Promise(r=>rec.onstop=()=>r(new Blob(chunks,{type:mime})));draw(img,handle,p,v);rec.start();await v.play();const begun=performance.now();await new Promise(r=>{function frame(now){draw(img,handle,p,v);if((now-begun)/1000<duration&&!v.ended)requestAnimationFrame(frame);else r()}requestAnimationFrame(frame)});v.pause();rec.stop();let blob=await result;await ac.close();stream.getTracks().forEach(t=>t.stop());return await new Promise(r=>{let f=new FileReader();f.onload=()=>r({data:f.result,mime});f.readAsDataURL(blob)})}
+rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};let result=new Promise(r=>rec.onstop=()=>r(new Blob(chunks,{type:mime})));draw(img,handle,p,v);rec.start();await v.play();const begun=performance.now();await new Promise(r=>{function frame(now){draw(img,handle,p,v);if((now-begun)/1000<3&&!v.ended)requestAnimationFrame(frame);else r()}requestAnimationFrame(frame)});v.pause();rec.stop();let blob=await result;await ac.close();stream.getTracks().forEach(t=>t.stop());return await new Promise(r=>{let f=new FileReader();f.onload=()=>r({data:f.result,mime});f.readAsDataURL(blob)})}
 </script>
 
