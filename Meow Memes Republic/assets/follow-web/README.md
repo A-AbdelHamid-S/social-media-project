@@ -1,4 +1,4 @@
-﻿# Browser follow screens
+# Browser follow screens
 
 From the workspace root, run:
 
@@ -9,3 +9,5 @@ Keep that terminal open. In Chrome or Edge, open this project's assets/follow-we
 The original supplied videos are copied beside the page. Their footage is keyed and scaled for display. Because the cursor is embedded in that footage, the entire animation is scaled down to make the cursor smaller. TikTok uses the single-follow segment (about 3.8–7.05 s). Reels overlays vary, so check the result in the target app.
 
 
+
+Each platform plays for 3.6 seconds. On the 1080 x 1920 canvas, the logo, handle and animation fit inside the conservative Facebook key-content rectangle (x=65–1015, y=269–1248). Preview separately on each platform because its overlays can differ.
