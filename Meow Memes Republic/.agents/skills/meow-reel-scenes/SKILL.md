@@ -1,4 +1,4 @@
----
+﻿---
 name: meow-reel-scenes
 description: Create or edit Meow Memes Republic vertical reel backgrounds, including Egyptian rooms and streets, with reference-matched camera framing and safe-area composition.
 ---
@@ -14,6 +14,12 @@ For a Meow Memes Republic room, home, street, or other reel background, read the
 - The shared examples show photorealistic vertical interiors and an exterior; warmth, exact furnishings, green screens, signs, and framing are example-specific rather than permanent defaults. Follow the current request.
 - Inspect the generated image for the requested camera and composition. A generative model does not guarantee pixel-exact positioning or canvas dimensions; check actual output and safe-area placement when tools allow, revise if necessary, and disclose unverified limits. Preview the final reel in the target app; UI and placement crops differ.
 
+## Saving and learning from each image
+
+- Before creating a reel image, read the [reel image log](../../../assets/reels-images/README.md) for relevant examples and lessons. Apply lessons only where they fit the current request.
+- Save each finished reel image in `assets/reels-images/` with a descriptive, content-specific filename. Give revisions distinct descriptive names unless the user asks to replace a file.
+- After each image, update the image log with its filename, subject, reference roles, requested composition and text, and any verified observations, user feedback, or unresolved issues. Record uncertainty honestly; do not present inferred preferences or unverified details as facts. Update this skill when a recurring preference or broadly useful lesson is established.
+
 ## Editing and recurring production needs
 
 - For the current playground reel, use `assets/playground-reel-realistic.png` as the latest scene reference. The user prefers the candid, realistic look and ground-level composition of the original reel reference over a polished, artificial-looking render. The supplied seaside playground informs the setting and colorful equipment; the reel reference informs the arrangement (swings left, slide and tower right, low play area in front). Keep the physical Arabic banner reading «ملاهي المياو» and space for characters unless the user requests changes. These details apply to this playground, not every future reel.
@@ -23,3 +29,4 @@ For a Meow Memes Republic room, home, street, or other reel background, read the
 - When matching a lighting reference, replicate the requested light source, direction and mood without adding unwanted sources; if a window is meant to show night, make the darkness outside visibly clear. Match individual decor items, placements, and exact supplied text only when requested.
 - When compositing several reference characters into a family photo, include each requested character, keep them recognizable and large enough within the frame, and place the photo where specified. If exact text or small identities are unclear in the result, say so.
 - For door or shadow staging, preserve the requested door opening, viewpoint and sightlines; place shadows on the specified side of the doorway with the requested number, identity and pose, and make the light and shadow relationship physically coherent. Make the hall visible when the request requires it.
+

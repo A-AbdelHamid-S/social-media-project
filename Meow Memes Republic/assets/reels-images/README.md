@@ -1,0 +1,40 @@
+﻿# Reel image log
+
+The authoritative instructions for creating reel images are in the [meow-reel-scenes skill](../../.agents/skills/meow-reel-scenes/SKILL.md). Read that skill, this log, and the [safe-area guide](../../safe-area.md) before making a reel image. Save finished images in this folder using descriptive filenames, and add an entry for each image. Record confirmed user feedback and useful lessons without treating an individual scene as a general preference.
+
+## Meow veterinary university campus
+
+- File: [meow-veterinary-university-campus.png](meow-veterinary-university-campus.png)
+- Request: An Egyptian university scene bearing the name «جامعة المياو للطب البيطري».
+- References: The first supplied image guided the university architecture; the second guided the street-level position and camera angle.
+- Composition: A domed stone university building, clock tower and palms, viewed along a paved campus approach with open foreground space.
+- Review: The user requested a descriptive filename and storage in the Meow project's reel image assets. No further visual feedback has been recorded. Check exact lettering and safe placement when using the image; a target-app preview has not been recorded.
+
+## Three cats in an Egyptian call center
+
+- File: [three-cats-egyptian-call-center.png](three-cats-egyptian-call-center.png)
+- Request: Recreate the supplied call center with no people and include the three supplied cats.
+- References: The first image provided the office setting; the next three provided the black cat, orange tabby, and gray-and-white kitten; the final image provided the office viewpoint and framing.
+- Composition: Three cats in the foreground of a blue-cubicle office with an Egyptian flag, desks and phones.
+- Review: A first version retained a distant person and a cartoon figure on a sign; these were removed in the saved revision. The kitten is low in the frame and may be obscured by reel overlays; check the target-app preview. No user feedback on the result has been recorded.
+
+## Three cats at call center desks
+
+- File: [three-cats-at-call-center-desks.png](three-cats-at-call-center-desks.png)
+- Revision of: `three-cats-egyptian-call-center.png`.
+- User requested each cat sitting on a desk, an empty foreground floor, and removal of the air-fresh banner. The saved revision shows the three cats on separate desks, a clear foreground, and no banner or visible people.
+- For further revisions of this scene, preserve those choices unless the user asks otherwise. Target-app preview has not been recorded.
+
+## Three cats working at a call center
+
+- File: [three-cats-working-at-call-center.png](three-cats-working-at-call-center.png)
+- Revision of: `three-cats-at-call-center-desks.png`.
+- User correction: The cats should sit on office chairs at their workstations as if working, rather than on the desk surfaces. The saved revision shows each cat on a chair, with a clear foreground, no visible people, and no air-fresh banner.
+- Use this as the latest reference for further revisions of this scene, preserving those choices unless the user requests changes. Target-app preview has not been recorded.
+
+## Two cats facing computers in the call center
+
+- File: [two-cats-facing-computers-call-center.png](two-cats-facing-computers-call-center.png)
+- Revision of: `three-cats-working-at-call-center.png`.
+- User requested removal of the right-side kitten and its desk and that each remaining cat look at its own computer screen. The black cat and orange tabby sit in chairs facing their monitors; the foreground remains clear, with no people or air-fresh banner.
+- Use this as the latest reference for further revisions of this scene unless the user requests otherwise. Target-app preview has not been recorded.
