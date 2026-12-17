@@ -38,3 +38,17 @@ The authoritative instructions for creating reel images are in the [meow-reel-sc
 - Revision of: `three-cats-working-at-call-center.png`.
 - User requested removal of the right-side kitten and its desk and that each remaining cat look at its own computer screen. The black cat and orange tabby sit in chairs facing their monitors; the foreground remains clear, with no people or air-fresh banner.
 - Use this as the latest reference for further revisions of this scene unless the user requests otherwise. Target-app preview has not been recorded.
+
+## Sunlit park bench
+
+- File: [sunlit-park-bench.png](sunlit-park-bench.png)
+- Request: Use the first image for position and the second image for the setting.
+- References: The first image guided the ground-level bench viewpoint; the second guided the sunny landscaped park, paths, palms, and distant building.
+- Composition: Empty bench in the foreground with space for a character; no text or social media overlays. The bench seat lies near the lower edge of the conservative key-content area, so check the target-app preview for overlay coverage.
+- Review: No user feedback or target-app preview recorded.
+
+## Sunlit park bench with welcome banner
+
+- File: [sunlit-park-bench-welcome-banner.png](sunlit-park-bench-welcome-banner.png)
+- Revision of: `sunlit-park-bench.png`. Added a physical banner bearing «اهلا بكم في حديقة المياو للحيوانات» above the bench, retaining the park setting and viewpoint.
+- Review: No target-app preview or user feedback recorded.
