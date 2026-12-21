@@ -89,3 +89,9 @@ The authoritative instructions for creating reel images are in the [meow-reel-sc
 - Composition: Unobstructed sofa, minimal decorations, no coffee table, and a framed animal family portrait above the sofa. The portrait depicts a white dog, a cow in a red head covering and a corgi.
 - Reuse: A separately generated, transparent-background version of the [framed family portrait](../transparent-items/animal-family-framed-portrait.png) is available as a reusable reference or overlay; its details are an approximation of the scene portrait.
 - Review: The sofa extends beyond the conservative side and bottom key-content boundaries. Target-app preview has not been recorded.
+
+## Egyptian car workshop — safe-area banner revision
+
+- File: [egyptian-car-workshop-safe-banner.png](egyptian-car-workshop-safe-banner.png)
+- Revision of: `egyptian-car-workshop-arabic-signs.png`; the original provided the car, workshop, and camera reference. The user supplied a reel screenshot showing the mechanic banner outside the safe area and asked that main content stay within it.
+- Composition: The mechanic banner was moved down and inward, approximately x=31–76% and y=22–32% of the image, inside the conservative safe-area rectangle. The car extends beyond the side and bottom boundaries. The intended banner text is «المياو لميكانيكة جميع انواع السيارات»; generated fine lettering should be checked at full size. No target-app preview has been verified.
