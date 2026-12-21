@@ -2,6 +2,13 @@
 
 The authoritative instructions for creating reel images are in the [meow-reel-scenes skill](../../.agents/skills/meow-reel-scenes/SKILL.md). Read that skill, this log, and the [safe-area guide](../../safe-area.md) before making a reel image. Save finished images in this folder using descriptive filenames, and add an entry for each image. Record confirmed user feedback and useful lessons without treating an individual scene as a general preference.
 
+## Egyptian car workshop
+
+- File: [egyptian-car-workshop-arabic-signs.png](egyptian-car-workshop-arabic-signs.png)
+- References: The first image guided the worn blue car and Egyptian tire workshop; the second guided the front three-quarter camera angle and car placement.
+- Revision: The user requested removal of the mechanic cat to add a character later, a background shop sign «سوبر ماركت المياو», and a right-wall banner «المياو لميكانيكة جميع انواع السيارات».
+- Review: The user noticed that the ن in «انواع» looked like ت because it had two dots. A further generated correction still appeared to have two dots; the saved image has an unresolved lettering error and needs a verified correction. Check Arabic signs character by character, including dots, before claiming text is correct. Target-app preview has not been recorded.
+
 ## Meow veterinary university campus
 
 - File: [meow-veterinary-university-campus.png](meow-veterinary-university-campus.png)
@@ -74,3 +81,11 @@ The authoritative instructions for creating reel images are in the [meow-reel-sc
 - References: The first image supplied bedroom furnishings; the second supplied the view across the bed toward the window; the third supplied the Nile riverfront and bridge; the fourth and fifth supplied wall poster designs.
 - Composition: Ornate bedroom furniture and colorful bedding, wall posters, and a nighttime Cairo riverfront through the window. No dog or social media overlays requested.
 - Review: Poster text and skyline are generated approximations; the posters extend beyond the conservative side and top safe-area boundaries. Target-app preview and user feedback have not been recorded.
+
+## Traditional sofa with family portrait
+
+- File: [traditional-sofa-family-portrait.png](traditional-sofa-family-portrait.png)
+- References: The original room supplied the carved brown sofa, rug and warm atmosphere; the second room supplied the animal family portrait; a reel screenshot guided the sofa-facing vertical composition.
+- Composition: Unobstructed sofa, minimal decorations, no coffee table, and a framed animal family portrait above the sofa. The portrait depicts a white dog, a cow in a red head covering and a corgi.
+- Reuse: A separately generated, transparent-background version of the [framed family portrait](../transparent-items/animal-family-framed-portrait.png) is available as a reusable reference or overlay; its details are an approximation of the scene portrait.
+- Review: The sofa extends beyond the conservative side and bottom key-content boundaries. Target-app preview has not been recorded.

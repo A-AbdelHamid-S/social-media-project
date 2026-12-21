@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="200" height="240" viewBox="0 0 200 240">
+  <title>Animated white accent rays</title>
+  <desc>Three white tapered rays pulse and rock in a half-second loop on a transparent background.</desc>
+  <g transform="translate(180 205)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0; -8; 0" keyTimes="0; 0.5; 1" dur="0.5s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1; 0.72; 1" keyTimes="0; 0.5; 1" dur="0.5s" repeatCount="indefinite"/>
+        <path d="M -22 -57 L -75 -173 Q -77 -177 -73 -180 L -54 -191 Q -50 -193 -47 -189 L -12 -62 Z" fill="white"/>
+        <path d="M -42 -29 L -118 -105 Q -121 -108 -118 -112 L -106 -128 Q -103 -131 -99 -128 L -33 -40 Z" fill="white"/>
+        <path d="M -53 -8 L -150 -22 Q -154 -23 -154 -27 L -154 -43 Q -154 -47 -149 -47 L -52 -21 Z" fill="white"/>
+      </g>
+    </g>
+  </g>
+</svg>

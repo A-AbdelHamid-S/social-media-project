@@ -19,6 +19,7 @@ For a Meow Memes Republic room, home, street, or other reel background, read the
 - Before creating a reel image, read the [reel image log](../../../assets/reels-images/README.md) for relevant examples and lessons. Apply lessons only where they fit the current request.
 - Save each finished reel image in `assets/reels-images/` with a descriptive, content-specific filename. Give revisions distinct descriptive names unless the user asks to replace a file.
 - After each image, update the image log with its filename, subject, reference roles, requested composition and text, and any verified observations, user feedback, or unresolved issues. Record uncertainty honestly; do not present inferred preferences or unverified details as facts. Update this skill when a recurring preference or broadly useful lesson is established.
+- Inspect requested Arabic lettering character by character, including dots and diacritics. Image generation can retain a misspelling through multiple edits; do not claim a correction succeeded without verifying it, and log any unresolved error.
 
 ## Editing and recurring production needs
 
