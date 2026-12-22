@@ -4,6 +4,13 @@ The authoritative instructions for creating reel images are in the [meow-reel-sc
 
 For the user's imported scene references, see the [asset catalog](../IMPORTED-ASSETS.md): school, bedrooms, living rooms and doors, shops, and other scenes are grouped under `imported/`. Their filenames are preserved; their exact history, text accuracy, and safe-area placement have not been verified.
 
+## Meow school playground and canteen
+
+- File: [meow-school-playground-canteen.png](meow-school-playground-canteen.png), 941 × 1672.
+- References: The original school photo guided the building and playground; a cafeteria image guided the ground-level viewpoint; supplied canteen and snack images guided the kiosk and merchandise. A project school image guided the Arabic sign style.
+- Composition: An outdoor school courtyard with two short benches, a canteen in front of the pavilion, and no people or characters. The requested signs are «كانتين المياو» and «مدرسة المياو الرسمية».
+- Review: The user selected this generated image for the assets. The foreground bench extends beyond the conservative reel safe area; target-app preview has not been verified.
+
 ## Classroom Arabic lesson board
 
 - File: [egyptian-classroom-arabic-lesson-board.png](egyptian-classroom-arabic-lesson-board.png), 941 × 1672.
