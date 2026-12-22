@@ -4,6 +4,27 @@ The authoritative instructions for creating reel images are in the [meow-reel-sc
 
 For the user's imported scene references, see the [asset catalog](../IMPORTED-ASSETS.md): school, bedrooms, living rooms and doors, shops, and other scenes are grouped under `imported/`. Their filenames are preserved; their exact history, text accuracy, and safe-area placement have not been verified.
 
+## Classroom Arabic lesson board
+
+- File: [egyptian-classroom-arabic-lesson-board.png](egyptian-classroom-arabic-lesson-board.png), 941 × 1672.
+- Request and references: Preserve the supplied yellow classroom and cat posters, replace «نتائج الامتحان» with the lesson and pinned cards from the second supplied board photo, and add classroom banners inspired by the imported school images.
+- Review: The original room and board layout are retained, with alphabet and number charts beside the board. The generated writing is an approximation rather than an exact transcription of the reference; the alphabet chart also contains repeated letters and needs correction if accuracy matters. The upper cat posters and right chart extend beyond the conservative safe area; target-app preview has not been verified.
+
+## Classroom Arabic lesson with teacher's chair
+
+- File: [egyptian-classroom-arabic-lesson-teacher-chair.png](egyptian-classroom-arabic-lesson-teacher-chair.png), a revision of the classroom lesson board image above.
+- Added an empty wooden and metal chair at the front right. Its legs overlap the student desk in the image, so check its placement when using the scene. The earlier lettering and safe-area limitations still apply; target-app preview has not been verified.
+
+## Classroom with centered teacher's chair
+
+- File: [egyptian-classroom-centered-teacher-chair.png](egyptian-classroom-centered-teacher-chair.png), a revision of the preceding image.
+- Moved the teacher's chair to the center of the floor in front of the board and removed the right-side chair. Use this as the latest reference for this scene. The earlier lettering and safe-area limitations still apply; target-app preview has not been verified.
+
+## Classroom with colorful welcome banner
+
+- File: [egyptian-classroom-welcome-banner-decorations.png](egyptian-classroom-welcome-banner-decorations.png), a revision of the centered-chair scene.
+- Added a colorful “Bienvenidos” banner and cards above the board, plus decorations inspired by the supplied classroom reference. The teacher's chair remains centered. Use this as the latest reference for this scene; the previous board and alphabet lettering limitations still apply, and the target-app preview has not been verified.
+
 ## Egyptian car workshop
 
 - File: [egyptian-car-workshop-arabic-signs.png](egyptian-car-workshop-arabic-signs.png)
@@ -97,3 +118,9 @@ For the user's imported scene references, see the [asset catalog](../IMPORTED-AS
 - File: [egyptian-car-workshop-safe-banner.png](egyptian-car-workshop-safe-banner.png)
 - Revision of: `egyptian-car-workshop-arabic-signs.png`; the original provided the car, workshop, and camera reference. The user supplied a reel screenshot showing the mechanic banner outside the safe area and asked that main content stay within it.
 - Composition: The mechanic banner was moved down and inward, approximately x=31–76% and y=22–32% of the image, inside the conservative safe-area rectangle. The car extends beyond the side and bottom boundaries. The intended banner text is «المياو لميكانيكة جميع انواع السيارات»; generated fine lettering should be checked at full size. No target-app preview has been verified.
+
+## Decorated school corridor
+
+- File: [school-corridor-classroom-door.png](school-corridor-classroom-door.png), 979 × 1606.
+- References: The first image guided the corridor, bee mural and floor; the second guided the centered viewpoint and visible classroom door; the third guided the bunting, Arabic signage and school decorations.
+- Review: The classroom door extends beyond the conservative side and bottom key-content boundaries. Generated Arabic lettering has not been verified character by character, and target-app preview has not been recorded.
