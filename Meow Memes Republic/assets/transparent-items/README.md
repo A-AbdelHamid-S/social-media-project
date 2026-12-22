@@ -2,6 +2,8 @@
 
 Reusable PNG overlays for Meow Memes Republic. Follow the [transparent-item workflow](../../.agents/skills/meow-transparent-items/SKILL.md) when creating or editing items.
 
+The [asset catalog](../IMPORTED-ASSETS.md) also lists imported food, bags, phones, characters, and household items under `imported/`. Transparency was sampled for sorting; check the actual alpha and edges before use. Green-screen references are cataloged separately.
+
 ## Human arm holding a long black belt
 
 - File: [human-arm-long-black-belt.png](human-arm-long-black-belt.png)

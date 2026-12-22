@@ -2,6 +2,8 @@
 
 The authoritative instructions for creating reel images are in the [meow-reel-scenes skill](../../.agents/skills/meow-reel-scenes/SKILL.md). Read that skill, this log, and the [safe-area guide](../../safe-area.md) before making a reel image. Save finished images in this folder using descriptive filenames, and add an entry for each image. Record confirmed user feedback and useful lessons without treating an individual scene as a general preference.
 
+For the user's imported scene references, see the [asset catalog](../IMPORTED-ASSETS.md): school, bedrooms, living rooms and doors, shops, and other scenes are grouped under `imported/`. Their filenames are preserved; their exact history, text accuracy, and safe-area placement have not been verified.
+
 ## Egyptian car workshop
 
 - File: [egyptian-car-workshop-arabic-signs.png](egyptian-car-workshop-arabic-signs.png)

@@ -5,6 +5,7 @@ Use these project workflows when asking for image generation in this workspace:
 - **Reel room or street:** [meow-reel-scenes](.agents/skills/meow-reel-scenes/SKILL.md). Example: “Use the Meow reel scene skill: make an Egyptian kitchen; match the camera angle in this reference.” Attach a camera reference and any Egyptian style references when relevant.
 - **Transparent item:** [meow-transparent-items](.agents/skills/meow-transparent-items/SKILL.md). Example: “Use the Meow transparent item skill: make a wooden chair viewed from the front.” Attach an item reference if needed.
 - **Transparent item assets:** [transparent-items](assets/transparent-items/README.md), including the arm holding a long black belt.
+- **Imported visual references:** [asset catalog](assets/IMPORTED-ASSETS.md) indexes the supplied scenes, transparent items, branding, green-screen elements, and other references by category. Inspect the actual reference and its lettering before reuse; imported versions are not necessarily approved finals.
 - **Frame and placement:** [safe-area guide](safe-area.md).
 - **Existing page:** [follow.html](follow.html) contains the Meow follow animation and refers to local images outside this folder.
 
