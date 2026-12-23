@@ -5,3 +5,11 @@ cwd = "G:\\web-dev\\fbMeme\\tiktok-mcp-server"
 enabled = true
 startup_timeout_sec = 20
 tool_timeout_sec = 60
+
+[mcp_servers.meow_youtube]
+command = "node"
+args = ["server.mjs"]
+cwd = "G:\\web-dev\\social-media-project\\youtube-analytics-mcp"
+enabled = true
+startup_timeout_sec = 20
+tool_timeout_sec = 60

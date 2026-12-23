@@ -1,0 +1,12 @@
+import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js';
+import {StdioServerTransport} from '@modelcontextprotocol/sdk/server/stdio.js';
+import {z} from 'zod';
+import {access} from './auth.mjs';
+const server=new McpServer({name:'meow-youtube-analytics',version:'1.0.0'});
+async function get(base,params){const u=new URL(base);for(const [k,v] of Object.entries(params))u.searchParams.set(k,v);const r=await fetch(u,{headers:{Authorization:`Bearer ${await access()}`}});const j=await r.json();if(!r.ok)throw Error(`YouTube request failed (${r.status}): ${j.error?.message||'unknown error'}`);return j}
+function tool(name,description,schema,fn){server.tool(name,description,schema,async args=>{try{return {content:[{type:'text',text:JSON.stringify(await fn(args))}]}}catch(e){return {isError:true,content:[{type:'text',text:e.message}]}}})}
+tool('youtube_channel','Show the authorized channel identity; verify it is Meow Memes Republic.',{},()=>get('https://www.googleapis.com/youtube/v3/channels',{part:'snippet,statistics',mine:'true'}));
+const date=z.string().regex(/^\d{4}-\d{2}-\d{2}$/);const ranges={start_date:date,end_date:date};
+tool('youtube_report','Read a non-monetary analytics report for the authorized channel.',{...ranges,report:z.enum(['daily','videos','traffic','countries','devices'])},({start_date,end_date,report})=>{const config={daily:['day','views,estimatedMinutesWatched,averageViewDuration,subscribersGained,subscribersLost','day'],videos:['video','views,estimatedMinutesWatched,averageViewDuration','-views'],traffic:['insightTrafficSourceType','views,estimatedMinutesWatched','-views'],countries:['country','views,estimatedMinutesWatched','-views'],devices:['deviceType','views,estimatedMinutesWatched','-views']}[report];return get('https://youtubeanalytics.googleapis.com/v2/reports',{ids:'channel==MINE',startDate:start_date,endDate:end_date,dimensions:config[0],metrics:config[1],sort:config[2],maxResults:'100'})});
+tool('youtube_retention','Read audience retention for one video.',{...ranges,video_id:z.string().regex(/^[A-Za-z0-9_-]{11}$/)},({start_date,end_date,video_id})=>get('https://youtubeanalytics.googleapis.com/v2/reports',{ids:'channel==MINE',startDate:start_date,endDate:end_date,dimensions:'elapsedVideoTimeRatio',metrics:'audienceWatchRatio,relativeRetentionPerformance',filters:`video==${video_id}`}));
+await server.connect(new StdioServerTransport());
