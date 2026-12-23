@@ -1,5 +1,7 @@
 # Facebook Vibe Coding and AI Memes Page Brief
 
+For dated owner requests from the December 2026 ChatGPT export, including group tone and Facebook meme layout, see [the organized summary](chat-export-summary.md) and [original user excerpts](chat-export-user-requests.md).
+
 ## Page Concept
 
 This Facebook page is focused on Arabic content about vibe coding, AI tools, developer culture, and funny AI-related situations. The main content format will be memes, short videos, reels, posts, captions, and shareable jokes that speak to Arabic-speaking programmers, tech enthusiasts, students, creators, and people interested in artificial intelligence.

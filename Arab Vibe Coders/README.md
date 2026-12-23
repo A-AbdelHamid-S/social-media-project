@@ -4,6 +4,8 @@ Arabic vibe-coding and AI meme page. Accounts: [Facebook](https://www.facebook.c
 
 ## Start here
 
+- **Historical ChatGPT requests:** see [the export excerpts](guidance/chat-export-user-requests.md) and [organized guidance](guidance/chat-export-summary.md).
+
 - **Any video or reel:** copy [the master prompt](prompts/master-video-prompt.md), fill in the fields, and give it to an AI with access to this workspace.
 - **Brand, audience, ideas, content workflow and agent boundaries:** use the [page brief](guidance/fb-vibe-coding-page-brief.md). It includes posting-time research and explicitly identifies information still needed.
 - **Visual assets:** the project images are in [assets](assets/).
