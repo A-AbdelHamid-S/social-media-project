@@ -2,6 +2,12 @@
 
 The user wants full 9:16 images with important decorations and main elements inside the safe area while the rest of the image remains fully rendered. The user clarified that the red-shaded area of their reference represents the safe area. The supplied image has no visible coordinate labels or complete frame context, so its precise bounds cannot be measured reliably from the displayed image alone. Do not claim the numbers below were measured from it.
 
+## Reserve space for text
+
+When composing a reel background, plan for the actual title and character labels as well as the platform safe area. Reserve a clear, low-detail region **inside** the usable area for the text; do not place a portrait, faces, signs, or other story-critical details behind it. Arrange those details in a separate visible region, with enough room for the intended text box and a comfortable gap. Keep the surrounding scene fully rendered; do not bake the text, a colored mask, or safe-area lines into the background unless requested. Check the composition with a representative title and character overlays in the target-app preview, and adjust their placement or the background if they overlap.
+
+The principal's office example shows why: a title across the upper center can cover the school portrait even when both are within the shaded safe area. Safe placement alone does not prevent text from obscuring important details.
+
 ## Practical starting guide
 
 [Meta's Facebook Reels image ad guide](https://en-gb.facebook.com/business/ads-guide/update/image/facebook-facebook-reels?locale=en_GB) advises leaving approximately 14% at the top, 35% at the bottom, and 6% at each side free of text, logos and other key creative elements. This is **ad placement guidance**, used here as a conservative design starting point for organic Facebook Reels, not a guarantee for all placements or devices. Verify with the current preview and the user's own full-size template if available.

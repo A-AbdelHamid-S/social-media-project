@@ -138,3 +138,9 @@ For the user's imported scene references, see the [asset catalog](../IMPORTED-AS
 - [Classroom door and corridor](egyptian-school-classroom-door-corridor.png), 941 × 1672: decorated Egyptian corridor inspired by the third reference, viewed through an open classroom door as in the fourth; space is left for the teacher and arriving cat.
 - [Principal's office and school portrait](egyptian-principal-office-school-portrait.png), 941 × 1672: visitor-facing desk inspired by the fifth and sixth references, Egyptian table flag inspired by the seventh, and a framed group portrait based on the five supplied animal images with the black principal centered. The intended heading is «اوائل المدرسة»; generated small lettering and character likenesses should be reviewed at full size. The top of the portrait extends slightly above the conservative key-content boundary.
 - All scenes are generated interpretations and approximate 9:16. The street and corridor camera references were interpreted from the supplied screenshots; target-app preview and user feedback have not been recorded.
+
+## Principal's office with title space
+
+- File: [egyptian-principal-office-title-space.png](egyptian-principal-office-title-space.png), 941 × 1672. Revision of the principal's office scene above, using that image as the edit reference.
+- The user's reel screenshot showed the upper-center title covering the school group portrait. The revision moves the portrait down and reserves a broad clear wall area above it for a separately added title; the desk, flag, office and five-animal portrait remain. The background contains no added title or safe-area overlay.
+- Place the title in the clear wall area and check its size, character labels and foreground characters against the portrait in the actual reel. Generated small Arabic lettering and the target-app preview remain unverified.
