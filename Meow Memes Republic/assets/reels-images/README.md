@@ -131,3 +131,10 @@ For the user's imported scene references, see the [asset catalog](../IMPORTED-AS
 - File: [school-corridor-classroom-door.png](school-corridor-classroom-door.png), 979 × 1606.
 - References: The first image guided the corridor, bee mural and floor; the second guided the centered viewpoint and visible classroom door; the third guided the bunting, Arabic signage and school decorations.
 - Review: The classroom door extends beyond the conservative side and bottom key-content boundaries. Generated Arabic lettering has not been verified character by character, and target-app preview has not been recorded.
+
+## School late-arrival reel scenes
+
+- [Egyptian street sidewalk](egyptian-street-sidewalk-school-reel.png), 941 × 1672: sunny, tree-lined Egyptian street guided by the first supplied photo, with pedestrian-level sidewalk framing inspired by the second. Clear foreground for the banana cat; a tree partly narrows the path farther back.
+- [Classroom door and corridor](egyptian-school-classroom-door-corridor.png), 941 × 1672: decorated Egyptian corridor inspired by the third reference, viewed through an open classroom door as in the fourth; space is left for the teacher and arriving cat.
+- [Principal's office and school portrait](egyptian-principal-office-school-portrait.png), 941 × 1672: visitor-facing desk inspired by the fifth and sixth references, Egyptian table flag inspired by the seventh, and a framed group portrait based on the five supplied animal images with the black principal centered. The intended heading is «اوائل المدرسة»; generated small lettering and character likenesses should be reviewed at full size. The top of the portrait extends slightly above the conservative key-content boundary.
+- All scenes are generated interpretations and approximate 9:16. The street and corridor camera references were interpreted from the supplied screenshots; target-app preview and user feedback have not been recorded.
